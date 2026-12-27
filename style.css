@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 6px;
+  overflow: hidden;
+}
+
+.widget-card {
+  width: 100%;
+  max-width: 420px;
+  background: linear-gradient(145deg, #181624 0%, #12101B 100%);
+  border: 1px solid #2D2844;
+  border-radius: 20px;
+  padding: 14px 16px;
+  color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* ส่วนหัว */
+.widget-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.day-label {
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+.badge {
+  background-color: #26213B;
+  color: #C4B5FD;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.badge.active {
+  background-color: rgba(167, 139, 250, 0.2);
+  color: #A78BFA;
+  border: 1px solid rgba(167, 139, 250, 0.4);
+}
+
+/* ส่วนกลาง */
+.widget-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.subject-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.room-info {
+  font-size: 0.85rem;
+  color: #CBD5E1;
+  font-weight: 500;
+}
+
+/* ส่วนล่าง */
+.widget-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+  border-top: 1px solid #252138;
+  font-size: 0.8rem;
+}
+
+.time-range {
+  color: #94A3B8;
+}
+
+.countdown-text {
+  font-weight: 700;
+  color: #A78BFA;
+}
+
+.countdown-text.urgent {
+  color: #34D399; /* เปลี่ยนเป็นสีเขียวมิ้นต์เมื่อกำลังเรียน */
+}
